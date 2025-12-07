@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Dress Collections</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <nav class="navbar-container">
+            <a href="index.html" class="logo">
+                <img src="e commerce/icons/fontbolt.png" alt="Nostra Logo">
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a class="active" href="collections.html">Collections</a>
+                <a href="contact.html">Contact</a>
+                <a href="reviews.html">Feedback</a>
+            </nav>
+
+            <div class="menu-icon" id="menuToggle">☰</div>
+        </nav>
+    </header>
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a class="active" href="collection.html">Collections</a>
+        <a href="contact.html">Contact</a>
+        <a href="reviews.html">Feedback</a>
+    </nav>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="section-title">Our <span>Collections </span></h1>
+
+            <section class="collections-page">
+
+
+                <!-- Search Bar -->
+                <input type="text" id="searchBar" placeholder="Search dresses..." onkeyup="searchProducts()">
+
+                <!-- Filter Buttons -->
+                <div class="filters">
+                    <button onclick="filterProducts('all')">All</button>
+                    <button onclick="filterProducts('womens')">Women</button>
+                    <button onclick="filterProducts('mens')">Men</button>
+                    <button onclick="filterProducts('kids')">Kids</button>
+                    <button onclick="filterProducts('Inner Garments')">Inner Garments</button>
+                </div>
+
+
+                <!-- Dress Products -->
+                <div class="product-container" id="productContainer">
+
+                    <!-- WOMEN -->
+                    <div class="product-card" data-category="womens">
+                        <img src="e commerce/images/floral.jpg">
+                        <h3>Women's Floral Dress</h3>
+                        <h5>$ 399</h5>
+                    </div>
+
+                    <div class="product-card" data-category="womens">
+                        <img src="e commerce/images/party wear.jpg">
+                        <h3>Women's Party Gown</h3>
+                        <h5>$ 499</h5>
+                    </div>
+                    <div class="product-card" data-category="womens">
+                        <img src="e commerce/images/women formal.jpg">
+                        <h3>Women's Formals</h3>
+                        <h5>$ 599</h5>
+                    </div>
+                    <div class="product-card" data-category="womens">
+                        <img src="e commerce/images/kurti set.jpg">
+                        <h3>Women's Kurti Set</h3>
+                        <h5>$ 349</h5>
+                    </div>
+
+                    <!-- MEN -->
+                    <div class="product-card" data-category="mens">
+                        <img src="e commerce/images/men formal.jpg">
+                        <h3>Men's Formal Shirt</h3>
+                        <h5>$ 399</h5>
+                    </div>
+
+                    <div class="product-card" data-category="mens">
+                        <img src="e commerce/images/tshirt.jpg">
+                        <h3>Men's Casual T-Shirt</h3>
+                        <h5>$ 299</h5>
+                    </div>
+
+                    <div class="product-card" data-category="mens">
+                        <img src="e commerce/images/men kurta.jpg">
+                        <h3>Men's Kurta</h3>
+                        <h5>$ 399</h5>
+                    </div>
+                    <div class="product-card" data-category="mens">
+                        <img src="e commerce/images/wedding.jpg">
+                        <h3>Couple Wedding Fits</h3>
+                        <h5>$ 2999</h5>
+                    </div>
+
+
+
+
+
+                    <!-- KIDS -->
+                    <div class="product-card" data-category="kids">
+                        <img src="e commerce/images/kid frock.jpg">
+                        <h3>Kids Frock</h3>
+                        <h5>$ 399</h5>
+                    </div>
+
+                    <div class="product-card" data-category="kids">
+                        <img src="e commerce/images/kids party.jpg">
+                        <h3>Kids Party Dress</h3>
+                        <h5>$ 999</h5>
+                    </div>
+
+                    <div class="product-card" data-category="kids">
+                        <img src="e commerce/images/kid traditional.jpg">
+                        <h3>Kids Traditional Dress</h3>
+                        <h5>$ 899</h5>
+                    </div>
+                    <div class="product-card" data-category="kids">
+                        <img src="e commerce/images/kid west.jpg">
+                        <h3>Kids Western Fits</h3>
+                        <h5>$ 399</h5>
+                    </div>
+                    <!--Inner Garments-->
+                    <div class="product-card" data-category="Inner Garments">
+                        <img src="e commerce/images/inner.jpg">
+                        <h3>Trunks</h3>
+                        <h5>$ 399 - Combo</h5>
+                    </div>
+                    <div class="product-card" data-category="Inner Garments">
+                        <img src="e commerce/images/mens vests.jpg">
+                        <h3>Men's Vests</h3>
+                        <h5>$ 399 - Combo</h5>
+                    </div>
+                    <div class="product-card" data-category="Inner Garments">
+                        <img src="e commerce/images/inner bottoms.jpg">
+                        <h3>Inner Bottoms</h3>
+                        <h5>$ 399 - Combo</h5>
+                    </div>
+                    <div class="product-card" data-category="Inner Garments">
+                        <img src="e commerce/images/Top Intimates.jpg">
+                        <h3>Top Intimates</h3>
+                        <h5>$ 399 - Combo</h5>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="main-footer">
+
+                <div class="footer-top">
+
+                    <div class="footer-column">
+                        <h3>About</h3>
+                        <a href="#">Our Story</a>
+                        <a href="#">Why Choose Us</a>
+                        <a href="#">Team</a>
+                        <a href="#">Careers</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h3>Explore</h3>
+                        <a href="#">Women's Fits</a>
+                        <a href="#">Wedding Fits</a>
+                        <a href="#">Mens's Collections</a>
+                        <a href="#">Top Deals</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h3>Help</h3>
+                        <a href="#">Customer Support</a>
+                        <a href="#">Online Purchase</a>
+                        <a href="#">New Collections</a>
+                        <a href="#">FAQs</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h3>Contact</h3>
+                        <a href="#">Email Us: keertikajaganathan7@gmail.com</a>
+                        <a href="#">Call Support: +91 9526342376 </a>
+                        <a href="#">WhatsApp</a>
+
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2025 NostraElagenzaWear • Created by Kiki</p>
+                </div>
+
+            </footer>
+            <script src="script.js"></script>
+
+</body>
+
+</html>
+</script>
